@@ -1,0 +1,16 @@
+[package]
+name = "azur_promilia_metadata"
+version = "0.1.0"
+authors = ["Irminsul.dev <https://github.com/Irminsul-dev>"]
+description = "A tool for decrypting the il2cpp metadata of a new game by Manjuu"
+license = "MIT"
+repository = "https://github.com/Irminsul-dev/ap_metadata"
+readme = "README.md"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.99"
+tracing = "0.1.41"
+ansi_term = "0.12.1"
+tracing-subscriber = "0.3.19"
+clap = { version = "4.5.45", features = ["derive"] }

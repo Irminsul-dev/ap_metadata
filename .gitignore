@@ -1,0 +1,5 @@
+/target
+.idea/
+.DS_Store
+global-metadata.dat
+global-metadata-decrypted.dat
